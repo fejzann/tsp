@@ -1,0 +1,1 @@
+<?php // Comparison framework
