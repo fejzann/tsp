@@ -1,7 +1,7 @@
 <?php
 
-require_once 'tsp_genetic_algorithm.php';
-require_once 'tsp_neural_network.php';
+require_once 'TSPGeneticAlgorithm.php';
+require_once 'TSPNeuralNetwork.php';
 
 class TSPComparison {
     private $testCases;
